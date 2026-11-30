@@ -88,11 +88,15 @@ Comparación entre las gráficas realizadas: variables.
 
 ![alt text](imagenes-4-curso/sem-m9.gif)
 
+**Factores que explican las variaciones de AOU y nutrientes en la sección?**
+
 T y S => termoclina bastante establecida. Los máx de nitrato y fosfato aparecen debajo de la termoclina (compuestos ligado a la MOP).
 El silicato tiene comportamiento diferente (crece hasta el fondo). Aumento debido a la retroalimentación de aguas frías de altas latitudes.
 Fluorescencia => se ve muy poca radiación (pequeña mancha roja => afloramiento de las Azores).
 Como afecta la lamina superficial a la distribución de nutrientes? no hay nutrientes en las aguas superficiales -> perfil nutriente. Aumento tanto de concentración de nutrientes como AOU en zona de la termoclina. Desplazandonos hacia la derecha, la concentración de nutrientes aumenta -> ver indicios de afloramiento.
 
 ---
+
+**Nutriente limitante:** 
 
 
