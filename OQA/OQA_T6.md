@@ -110,4 +110,17 @@ Claramente inferior a 16 hasta que se pase el afloramiento de las Azores. La par
 
 Los valores tan elevados en la zona superficiales puede deberse a la fotosíntesis (consume nitrato y aumenta la alcalinidad total). En la parte del afloramiento hay una disminución de alcalinidad (zona derecha de la gráfica). Utilizando la AT no hay evidencias del transporte de C.
 
-Teniendo en cuenta el DIC: 
+Teniendo en cuenta el DIC: Se retira de las aguas superficiales -> evidencias de transporte de C mediante el estudio del DIC.
+
+![alt text](imagenes-4-curso/sem-m12.gif)
+
+**Como cambia especiación del C con la profundidad?**
+
+![alt text](imagenes-4-curso/sem-m13.gif)
+
+![alt text](imagenes-4-curso/sem-m14.gif)
+
+![alt text](imagenes-4-curso/sem-m15.gif)
+
+
+
