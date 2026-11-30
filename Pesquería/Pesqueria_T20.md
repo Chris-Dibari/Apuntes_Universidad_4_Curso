@@ -17,3 +17,34 @@ p, li, div, h2, h3 {
 
 ##  Pesquerías. TEMA 20. Ordenación pesquera.
 
+Hay interacción entre ser humano y pesca -> afectación de las poblaciones. Explotación excesiva puede dar lugar a diferentes respuestas (no siempre la misma), por ej. extinción de stock, recuperación cíclica, etc.
+La realidad es que se pesca más de lo que el ecosistema es capaz de producir.
+
+No todas las especies responden de la misma manera a la presión extrativa.
+Inicio de la pesca -> La selectividad y el valor comercial favorecen a menudo la extracción de individuos grandes.
+Respuesta del stock -> Puede haber compensación por crecimiento o supervivencia. Depende de la especie y del ambiente.
+Extracción excesiva -> Se reduce la biomasa y puede disminuir la capacidad de recuperación.
+
+La respeusta a la pesca no es uniforme: Crecimiento, longevidad, madurez y éxito del reclutamiento. Intensidad de pesca, selectividad, capacidad tecnológica y rentabilidad.
+La misma presión puede producir resultados diferentes También una misma especie puede responder de forma distinta cuando cambia el ecosistema.
+
+**Ejemplo: colapso del bacalao en costas de Terranova.**
+
+1968 Máximo histórico de capturas: alrededor de 800.000 t.
+1992 Moratoria tras el colapso del bacalao del norte (2J3KL).
+2024 Reapertura comercial, tras una pesquería limitada de 2006–2023.
+2026–27 TAC de 59.000 t para este stock.
+
+Quince años después, en 2007, el bacalao se pudo volver a pescar en sus caladeros tradicionales, pero se pescaron tan solo 2700 t.
+Una reapertura no implica volver a la biomasa ni a las capturas de los años 60.
+
+1950–2006 -> El Niño altera el afloramiento, la distribución y el reclutamiento. Las capturas reflejan abundancia, disponibilidad, esfuerzo y decisiones de gestión.
+
+![alt text](<imagenes-4-curso/peces-20.1.png>)
+
+El calentamiento afecta también a la acuicultura: concha de abanico, almeja fina y yuyo (alga).
+
+![alt text](<imagenes-4-curso/peces-20.2.png>)
+
+
+
