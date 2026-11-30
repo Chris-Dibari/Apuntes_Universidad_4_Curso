@@ -133,4 +133,3 @@ Hasta 4000m de profundidad son estables, más abajo tienden a disolverse como in
 ![alt text](imagenes-4-curso/sem-m17.gif)
 
 Como esperado, la isolinea de Ar se confirma más superficial.
-
