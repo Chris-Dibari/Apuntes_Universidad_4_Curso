@@ -101,3 +101,13 @@ Controlar capturas exige seguimiento fiable y coordinación con la selectividad.
 
 ![alt text](<imagenes-4-curso/peces-20.7.png>)
 
+![alt text](<imagenes-4-curso/peces-20.8.png>)
+
+**Talla mínima:** Es un control disponible para los gestores, destinado a minimizar las capturas de peces pequeños. Esta medida de control se decide con frecuencia basándose en consideraciones respecto al rendimiento por recluta, como por ejemplo, evitar la sobrepesca de crecimiento. Es decir, las regulaciones de talla mínima tienen como objetivo alterar el tipo de explotación para que los peces jóvenes tengan más oportunidad de crecer antes de ser vulnerables a la pesca.
+
+La medida de ordenación de las tallas mínimas supone una limitación inferior en el tamaño de las capturas.
+
+Esto se consigue:
+En el caso de redes con la LUZ DE MALLA
+En el caso de anzuelos con EL TAMAÑO DEL ANZUELO ESTA REGULACIÓN ESTÁ RELACIONADA CON SELECTIVIDAD DE TAMAÑO. PERO ¿ES EFECTIVA ESTA MEDIDA?
+
