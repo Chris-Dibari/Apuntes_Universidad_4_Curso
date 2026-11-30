@@ -111,3 +111,29 @@ Esto se consigue:
 En el caso de redes con la LUZ DE MALLA
 En el caso de anzuelos con EL TAMAÑO DEL ANZUELO ESTA REGULACIÓN ESTÁ RELACIONADA CON SELECTIVIDAD DE TAMAÑO. PERO ¿ES EFECTIVA ESTA MEDIDA?
 
+Sobrepesca de reclutamiento: la fecundidad de las hembras aumenta con el tamaño.
+Sobrepesca genética: los ejemplares más grandes han demostrado una mayor capacidad de supervivencia, su extracción genética va en contra del sistema de selección natural y también en otras actividades ganaderas y agrícolas. La explotación actual lleva a una pérdida de capital genético qu a la larga tiene que ser negativo para la población. 
+
+**Las vedas temporales:**
+
+Prohibición de pescar durante un periodo definido para una zona, especie, modalidad o combinación de ellas.
+
+LAS VEDAS TEMPORALES PUEDEN ACTUAR EN DOS FRENTES:
+
+- Como simple regulación o disminución del tiempo de pesca (reducir días actividad,..)
+- Para evitar la captura de ciertas clases de talla o edad (de una o varias especies) al coincidir su aparición en una determinada época (protección biológica).
+- VEDAS TEMPORALES DE ARRASTRE: no se aplican al tipo de especie sino al arte. La veda puede coincidir con la autorización de otros artes demersales (redes, palangres, etc.).
+- VEDAS TEMPORALES DE CERCO: constituye básicamente una veda a la captura de anchoa y sardina.
+Otros artes distintos pueden desembarcar las especies propias de los artes vedados temporalmente.
+
+ASPECTOS BIOLÓGICOS ¿Cuál puede ser la justificación biológica de una veda temporal?
+
+1. En principio seria la **eliminación del tiempo de pesca**. Dos meses de veda (el tiempo habitual de las vedas temporales) representan una disminución de casi un 17% del tiempo total de pesca. ¿TENDRIA EL MISMO EFECTO eliminar tiempo de pesca a lo largo del año, por ejemplo, eliminando un día a la semana de pesca (= a quitar el 20% de tiempo de pesca)?.
+2. En el caso de la **veda de arrastre**:
+• El arrastre captura muchas especies con periodos de reproducción y reclutamiento distintos, por lo que un particular periodo solamente beneficiaría el reclutamiento o la reproducción de algunas especies.
+• ”Dejar descansar el fondo" o facilitar que "el fondo se recupere”
+• Presenta un problema adicional, el "efecto frontera”: aparición de desequilibrios en las flotas de las poblaciones con y sin veda.
+3. La **veda de cerco**: Dada la época en que se practica, se justifica para evitar las capturas de los individuos inmaduros de la anchoa, evitando la sobrepesca de reclutamiento que impida que los individuos se reproduzcan al menos una vez.
+
+![alt text](<imagenes-4-curso/peces-20.9.png>)
+
