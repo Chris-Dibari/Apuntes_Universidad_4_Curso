@@ -59,7 +59,28 @@ Una vez obtenido el mapa: import > ODV Spreadsheet > Seleccionamos el archivo y 
 
 ---
 
-**Parte II:** utilizando la sección:
+**Parte II:** utilizando la sección: Interpretación biogeoquímica de la sección
+
+- Que factores explican las variaciones de AOU y nutrientes en la sección?
+- Que nutriente limita la PP en aguas superficiales?
+- Explicar la distribución vertical de alcalinitad, DIC y pH. Como cambia especiación del C con la profundidad? Que evidencias existen de la bomba de C? (valores más pequeños arriba y más grandes abajo) Como varía el grado de saturación de $CaCO_3$ (disminuye con h).
+
+Se importa en ODV el fichero en .txt: Roseta profunda datos ODV
+Fichero ODV -> Ultimo-seminario-ODV-3011
+
+Comparación entre las gráficas realizadas: variables.
+
+![alt text](imagenes-4-curso/Ultimo-seminario-ODV-3011_mapa1.gif)
+
+![alt text](imagenes-4-curso/Ultimo-seminario-ODV-3011_mapa2.gif)
+
+![alt text](imagenes-4-curso/Ultimo-seminario-ODV-3011_mapa3.gif)
+
+![alt text](imagenes-4-curso/Ultimo-seminario-ODV-3011_mapa4.gif)
+
+![alt text](imagenes-4-curso/Ultimo-seminario-ODV-3011_mapa5.gif)
+
+![alt text](imagenes-4-curso/Ultimo-seminario-ODV-3011_mapa6.gif)
 
 
 
