@@ -17,6 +17,10 @@ p, li, div, h2, h3 {
 
 ## Ecosistemas Marinos. TEMA 7. Modelado de ecosistemas.
 
+**Introducción al modelado ecosistémico**
+
+
+
 **Modelo NPZ** = Nutrients-Phytoplancton-Zooplancton.
 Es el modelo más simple que puede expresar las relaciones principales en el ecosistema pelágico. Un NPZD incluiría también el compartimiento de detritus y aún seguiría siendo simple. No obstante, tienen su utilidad y, además, son el germen de muchos modelos más complejos.
 
@@ -31,6 +35,13 @@ Definición de las relaciones: Flujos (entrada-salida de N) y cambio en los comp
 
 ![alt text](<imagenes-4-curso/OBA-7.2.png>)
 
+En nutrientes, la asimilación es negativa, por lo tanto en la fórmula falta el signo menos delante del cociente en el primer término.
+
+**Fito:** el aumento de biomasa con el tiempo.
+El crecimiento se asintotiza ($V_m$ = crecimiento máx). La concentración de nutrientes (N) aparece tanto en numerador que denominador, sumados a la cte de semisaturación y arriba multiplicado por P = biomasa del fito.
+El término que se resta es la mortalidad del fito por grazing (depredado por zooplancton).
+La cte de Ivlev es en realidad un parámetro = cambia de especie en especie, mientras que una cte es cte para todo.
+
 ![alt text](<imagenes-4-curso/OBA-7.3.png>)
 
 
@@ -40,3 +51,6 @@ Definición de las relaciones: Flujos (entrada-salida de N) y cambio en los comp
 
 
 
+
+
+</div>
