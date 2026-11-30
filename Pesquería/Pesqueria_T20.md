@@ -49,6 +49,22 @@ El calentamiento afecta también a la acuicultura: concha de abanico, almeja fin
 El tema de colapso también se ha producido por el tema de cambios en régimen de viento (afloramiento, PP). El seguimiento en dichas zonas se lleva a cabo con satelites que detectan cambios en la PP (que afecta toda la zona -> fallos de reclutamiento, etc)
 Alta productividad no garantiza resistencia a una explotación intensa.
 
+![alt text](<imagenes-4-curso/peces-20.3.png>)
 
+![alt text](<imagenes-4-curso/peces-20.4.png>)
 
+**Sintomas de sobreexplotación:**
 
+- Disminución de los desembarcos totales (capturas).
+- Descenso de la CPUE. Aumenta el esfuerzo pero las capturas se mantienen o disminuyen.
+- Desplazamiento de las capturas hacia tallas y edades menores.
+- Desplazamiento de las capturas hacia especies acompañantes de escaso interés anterior (aumentan las especies secundarias).
+- Alteraciones y fallos en el reclutamiento.
+
+Toma de decisiones en el proceso de la ordenación pesquera. La toma de decisiones ocurre en varias escalas de tiempo: a lo largo de días o semanas (línea punteada doble), anualmente (línea sólida) y menos frecuentemente, por ejemplo, cada 3 o 5 años (línea sólida/punteada).
+
+**Donde aparece la incertidumbre en ordenación pesquera:** 
+
+![alt text](<imagenes-4-curso/peces-20.5.png>)
+
+La gestión debe reconocer estas incertidumbres, reducirlas y evaluar su efecto.
