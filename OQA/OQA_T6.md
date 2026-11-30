@@ -99,4 +99,9 @@ Como afecta la lamina superficial a la distribución de nutrientes? no hay nutri
 
 **Nutriente limitante:** 
 
+Me interesa localizar en la gráfica de N/P la relación de Redfield (valores por encima y por debajo de esta relación).
+Claramente inferior a 16 hasta que se pase el afloramiento de las Azores. La parte izq -> relación N/P < 16. Por tanto, el nutriente limitante es N (si fuera > 16 el limitante sería el P). Donde se produce la zona de afloramiento, la relación es muy próxima a 16 y no se sabe claramente si algún nutriente actúa como limitante.
+
+![alt text](imagenes-4-curso/sem-m10.gif)
+
 
