@@ -122,5 +122,20 @@ Teniendo en cuenta el DIC: Se retira de las aguas superficiales -> evidencias de
 
 ![alt text](imagenes-4-curso/sem-m15.gif)
 
+Se han tenido en cuenta también las gráficas de AT y el DIC.
+Zona de termoclina -> mayor valor de $CO_2$ y mayor consumo de $O_2$.
+
+Grado de saturación va disminuyendo con la profundidad. Se dibuja un contorno de 1 (omega, solubilidad del Carbonato cálcico).
+Hasta 4000m de profundidad son estables, más abajo tienden a disolverse como indica la gráfica.
+
+![alt text](imagenes-4-curso/sem-m16.gif)
+
+
+
+
+
+
+
+
 
 
