@@ -70,18 +70,29 @@ Fichero ODV -> Ultimo-seminario-ODV-3011
 
 Comparación entre las gráficas realizadas: variables.
 
-![alt text](imagenes-4-curso/Ultimo-seminario-ODV-3011_mapa1.gif)
+![alt text](imagenes-4-curso/sem-m1.gif)
 
-![alt text](imagenes-4-curso/Ultimo-seminario-ODV-3011_mapa2.gif)
+![alt text](imagenes-4-curso/sem-m2.gif)
 
-![alt text](imagenes-4-curso/Ultimo-seminario-ODV-3011_mapa3.gif)
+![alt text](imagenes-4-curso/sem-m3.gif)
 
-![alt text](imagenes-4-curso/Ultimo-seminario-ODV-3011_mapa4.gif)
+![alt text](imagenes-4-curso/sem-m4.gif)
 
-![alt text](imagenes-4-curso/Ultimo-seminario-ODV-3011_mapa5.gif)
+![alt text](imagenes-4-curso/sem-m5.gif)
 
-![alt text](imagenes-4-curso/Ultimo-seminario-ODV-3011_mapa6.gif)
+![alt text](imagenes-4-curso/sem-m6.gif)
 
+![alt text](imagenes-4-curso/sem-m7.gif)
 
+![alt text](imagenes-4-curso/sem-m8.gif)
+
+![alt text](imagenes-4-curso/sem-m9.gif)
+
+T y S => termoclina bastante establecida. Los máx de nitrato y fosfato aparecen debajo de la termoclina (compuestos ligado a la MOP).
+El silicato tiene comportamiento diferente (crece hasta el fondo). Aumento debido a la retroalimentación de aguas frías de altas latitudes.
+Fluorescencia => se ve muy poca radiación (pequeña mancha roja => afloramiento de las Azores).
+Como afecta la lamina superficial a la distribución de nutrientes? no hay nutrientes en las aguas superficiales -> perfil nutriente. Aumento tanto de concentración de nutrientes como AOU en zona de la termoclina. Desplazandonos hacia la derecha, la concentración de nutrientes aumenta -> ver indicios de afloramiento.
+
+---
 
 
