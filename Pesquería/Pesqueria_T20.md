@@ -141,3 +141,57 @@ ASPECTOS BIOLÓGICOS ¿Cuál puede ser la justificación biológica de una veda 
 
 ![alt text](<imagenes-4-curso/peces-20.11.png>)
 
+**ÁREAS MARINAS PROTEGIDAS:**
+Son áreas costeras, estuáricas u oceánicas creadas para proteger la biodiversidad y los habitats marinos, asegurando la protección de los recursos y el desarrollo sostenible
+
+**RESERVAS MARINAS:**
+Son zonas establecidas de manera permanente para proteger la biodiversidad y la vida marina. Pueden ser establecidas para proteger habitats de alevinaje, u otros que tengan importancia en el sistema marino, asi como para proteger especies determinadas, asi como para la investigación. No suelen ser de gran tamaño. 
+
+ZONAS EN LA QUE SE PROHIBE TOTAL O PARCIALMENTE LA PESCA PARA QUE ȘE RECUPERE LA ESTRUCTURA DEMOGRÁFICA DE LAS POBLACIONES EXPLOTADAS Y QUE ACTÚE DE ZONA DE REPOBLACIÓN DE LAS ÁREAS VECINAS.
+
+BENEFICIARIOS POTENCIAS DE LAS RESERVAS:
+- Especies explotadas
+- El ambiente
+- Los pescadores
+- Las organizaciones de gestión y ordenación
+- El publico en general
+- La asociaciones socioeconómicas 
+
+La creación de una zona de reserva supone el retorno a una situación inicial de la pesquería en la que sólo se explotan determinadas zonas del área de distribución de la población existiendo lugares que quedan fuera del alcance de la flota.
+
+**Beneficios potenciales en el interior:**
+
+MORTALIDAD POR PESCA (Beneficio directo a corto plazo, inmediato)
+- Elimina la mortalidad por pesca de las especies objeto de todos los tamaño y edades.
+- Elimina la mortalidad de los bycatch
+- Elimina la mortalidad incidental debida al uso de artes de pesca
+- Elimina la mortalidad indirecta por destrucción de hábitats debida a la actividad de artes
+
+TAMAÑO DE LA POBLACIÓN (Beneficio directo a corto - medio plazo)
+- Incrementa la abundancia, densidad y/o biomasa de ciertas especies
+- Incrementa la abundancia y/o densidad de reproductores de ciertas especies.
+
+ESTRUCTURA DE LA POBLACIÓN (Beneficio directo a corto - medio plazo)
+- Incremento del tamaño o edad media de especies objetivo.
+- Restaura/ Mantiene la estructura de tamaño o de edades de las poblaciones de la reserva.
+
+**Beneficios potenciales en el exterior:**
+
+Algunos trabajos han demostrado que individuos de peces, crustáceos o cefalópodos marcados en las reservas eran capturados fuera de ellas (Davis y Dodrill, 1980; Yamasaki y Kuwahara, 1990; MacDiarmid y Breen, 1993; Atwood & Bennet, 1994; Sauer, 1995; Bohnsack, 1998).
+
+![alt text](<imagenes-4-curso/peces-20.12.png>)
+
+Una reserva marina tiene que ser lo suficientemente grande para que se produzca un incremento significativo de la abundancia en su interior pero lo suficientemente pequeña para permitir la exportación de biomasa.
+
+**Inconvenientes de las reservas de pesca desde el punto de vista de la ordenación pesquera**
+
+1. Oposición de determinados grupos con interés específicos: la negociación con los afectados es siempre necesaria
+2. Problemas en el balizamiento y delimitación de las áreas protegidas, y en vigilancia y educación de los usuarios y visitantes
+3. Resistencia a los cambios por la incertidumbre de los resultados e inercia de la administración a la introducción de modificaciones
+4. Desfase entre el establecimiento de la reserva y el momento en que se alcanzan resultados. Cuanto mas severa es la sobrepesca mas tiempo transcurre. TAMBIEN INFLUYE LA BIOLOGIA DE LA ESPECIE (la duración de su ciclo de vida).
+5. Las reservas no benefician a las especies migratorias
+6. El incremento de los costes de los pescadores, al alejarse en muchas ocasiones los sitios de faena
+7. Las áreas adyacentes permitidas suelen incrementar el esfuerzo de pesca (este efecto aumenta cuanto mayor sea el tamaño de la reserva)
+8. No esta clara la política a seguir: muchas reservas pequeñas o pocas grande.
+
+</div>
