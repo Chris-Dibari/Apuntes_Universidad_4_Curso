@@ -137,3 +137,7 @@ ASPECTOS BIOLÓGICOS ¿Cuál puede ser la justificación biológica de una veda 
 
 ![alt text](<imagenes-4-curso/peces-20.9.png>)
 
+![alt text](<imagenes-4-curso/peces-20.10.png>)
+
+![alt text](<imagenes-4-curso/peces-20.11.png>)
+
