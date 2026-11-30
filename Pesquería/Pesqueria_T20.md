@@ -46,5 +46,9 @@ El calentamiento afecta también a la acuicultura: concha de abanico, almeja fin
 
 ![alt text](<imagenes-4-curso/peces-20.2.png>)
 
+El tema de colapso también se ha producido por el tema de cambios en régimen de viento (afloramiento, PP). El seguimiento en dichas zonas se lleva a cabo con satelites que detectan cambios en la PP (que afecta toda la zona -> fallos de reclutamiento, etc)
+Alta productividad no garantiza resistencia a una explotación intensa.
+
+
 
 
