@@ -107,6 +107,8 @@ Métodos basados en la abundancia de huevos pelágicos:
 - Método de producción diaria de huevos (DEPM)
 - Método de reducción diaria de la fecundidad (DRFM)
 
+Se utlizan como medida previa de gestión.
+
 **ICTIOPLANCTON:**
 
 1. Determinación de la época de puesta
