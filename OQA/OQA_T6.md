@@ -104,4 +104,10 @@ Claramente inferior a 16 hasta que se pase el afloramiento de las Azores. La par
 
 ![alt text](imagenes-4-curso/sem-m10.gif)
 
+**Tercer punto:**
 
+![alt text](imagenes-4-curso/sem-m11.gif)
+
+Los valores tan elevados en la zona superficiales puede deberse a la fotosíntesis (consume nitrato y aumenta la alcalinidad total). En la parte del afloramiento hay una disminución de alcalinidad (zona derecha de la gráfica). Utilizando la AT no hay evidencias del transporte de C.
+
+Teniendo en cuenta el DIC: 
