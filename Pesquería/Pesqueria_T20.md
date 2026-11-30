@@ -68,3 +68,36 @@ Toma de decisiones en el proceso de la ordenación pesquera. La toma de decision
 ![alt text](<imagenes-4-curso/peces-20.5.png>)
 
 La gestión debe reconocer estas incertidumbres, reducirlas y evaluar su efecto.
+
+**Objetivos de la ordenación pesquera:**
+
+- Biología: Mantener el stock y su capacidad de renovación.
+- Económicos: Mejorar rentabilidad e ingresos netos a largo plazo.
+- Ecológicos: Reducir impactos en hábitats, capturas incidentales y redes tróficas.
+- Sociales: Sostener empleo, cultura y medios de vida ligados a la pesca.
+
+Problemas: las metas biológicas y ecológicas se pueden visualizar como las limitaciones para lograr los beneficios económicos y sociales deseados.
+
+**Medidas de gestión: tres puntos de actuación**
+
+- Sobre las capturas: TAC y cuotas limitan cuánto se puede extraer.
+- Sobre el esfuerzo Buques, licencias, días u horas de pesca y cantidad de aparejo.
+- Sobre la capturabilidad: Selectividad, diseño del arte, zonas de pesca y capacidad tecnológica.
+
+Una combinación coherente suele funcionar mejor que una medida aislada.
+
+**Reducir la presión o cambiar qué peces se capturan**
+
+Menor intensidad -> Si la selectividad permanece igual, reducir esfuerzo puede bajar la mortalidad por pesca de todas las edades en proporción similar.
+Distinta selección -> Mallas, anzuelos, tallas mínimas y zonas protegidas pueden cambiar de forma desigual la mortalidad de cada talla o edad.
+
+**Control de las capturas:**
+
+Límite de extracción: TAC y cuotas para las especies objetivo y, cuando procede, las capturas accesorias. Aplicación a una pesquería mixta Los límites deben reflejar la vulnerabilidad y productividad de cada especie. Una especie con cuota escasa puede limitar la actividad del conjunto.
+
+Controlar capturas exige seguimiento fiable y coordinación con la selectividad.
+
+![alt text](<imagenes-4-curso/peces-20.6.png>)
+
+![alt text](<imagenes-4-curso/peces-20.7.png>)
+
