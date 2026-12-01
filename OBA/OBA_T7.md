@@ -80,7 +80,8 @@ Como un ejemplo complementario a los modelos de marisma, el modelo de Narraganse
 
 ![alt text](<imagenes-4-curso/OBA-7.6.png>)
 
-¿Variables de estado? ¿Variables externas?
+Variables de estado: nutrientes, zoo, fito, benthos..
+Variables externas: sol, marea, inputs advectivos (no dependen de lo que hay dentro, no se calcula con biomasa etc).
 
 En la naturaleza, todas las variables están continuamente cambiando. Hay que encontrar fórmulas acopladas que integren todas estas regulaciones.
 
