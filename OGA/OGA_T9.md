@@ -23,5 +23,6 @@ Impactos en:
 - tipo biológico
 - en la columna de agua
 - compactación del sedimento
-- etc
+
+
 
