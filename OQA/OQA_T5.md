@@ -368,7 +368,7 @@ Cantidad de nitrato que se ha reciclado y que está presente en el medio marino 
 
 <img src="imagenes-4-curso/captu-oqa-5.24.png" style="display: block !important; margin-left: auto !important; margin-right: auto !important; width: 50% !important; height: auto !important;">
 
-<img src="imagenes-4-curso/ccaptu-oqa-5.25.png" style="display: block !important; margin-left: auto !important; margin-right: auto !important; width: 50% !important; height: auto !important;">
+<img src="imagenes-4-curso/captu-oqa-5.25.png" style="display: block !important; margin-left: auto !important; margin-right: auto !important; width: 50% !important; height: auto !important;">
 
 Forma de obtener los trazadores conservativos.
 
