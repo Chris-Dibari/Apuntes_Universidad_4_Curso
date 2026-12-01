@@ -353,7 +353,16 @@ Calcular la parte de los nutrientes de origen oxidativo debido a la respiración
 
 ![alt text](<imagenes-4-curso/captu-oqa-5.22.png>)
 
+$[O2]_{exp}$ = $[O2]_{pref}$ - $Δ[O2]_{ox}$
 
+Donde el último término es la utilización aparente de $O_2$:
+AOU = $[O_2]^* - [O_2]_{exp}$
+
+Con respiración aerobia los organismos tienen más cantidad de energía por mol de MO empleada (vía más rentable).
+
+![alt text](<imagenes-4-curso/captu-oqa-5.23.png>)
+
+![alt text](<imagenes-4-curso/captu-oqa-5.24.png>)
 
 
 
