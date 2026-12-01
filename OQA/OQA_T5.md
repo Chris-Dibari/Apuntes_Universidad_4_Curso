@@ -264,7 +264,7 @@ La distribución de la ATN sugiere que las cuencas oceánicas de los principales
 - $pCO_2$: No es conservativo. Se mide por medio de un analizador de gases IR no dispersivo (IRGA).
 - CID o $TCO_2$: No es conservativo. Se mide por medio de técnicas culumbimétricas.
 
-### Modelos para estimar el carbono antropogénico
+### 5. Modelos para estimar el carbono antropogénico
 
 Hay muchos modelos para esta finalidad. Objetivo: tener idea de como se han ido desarrollando y en que se basan.
 
@@ -322,5 +322,41 @@ Los modelos de retrocálculo se pueden clasificar en dos grandes grupos:
 
 1. Transient-Tracer-Method (TTD) -> Usan trazadores transitorios (CFCs) como proxys para estimar $C_{ant}$.
 2. Carbon-based methods -> Requieren medidas de $TCO_2$, AT, $O_2$, T y eventualmente S y algunos nutrientes.
+
+### 6. Utilización de nutrientes como trazadores de masas de agua
+
+Forman parte de los trazadores bioquímicos como el $O_2$.
+Se utilizan las concentraciones de nitrato, fosfato y silicato.
+TRAZADOR natural, ambiental, NO Conservativo.
+
+- Nitrato (NO₃⁻): Su concentración puede indicar la productividad primaria en diferentes áreas del océano.
+- Fosfato (PO₄³⁻): Su distribución ayuda a identificar zonas de upwelling y áreas ricas en nutrientes.
+- Silicato (SiO₄⁴⁻): Su presencia puede señalar la actividad biológica y la distribución de fitoplancton.
+
+Se utilizan para:
+
+- Estudios de Circulación Oceánica: Los nutrientes pueden ayudar a rastrear la circulación de masas de agua y a identificar corrientes oceánicas.
+- Estudios Climáticos: Al rastrear la distribución de nutrientes, los científicos pueden entender mejor cómo los cambios climáticos afectan la productividad oceánica y los ciclos biogeoquímicos.
+- Investigación de Ecosistemas Marinos: Los trazadores de nutrientes permiten estudiar la dinámica de los ecosistemas marinos y cómo los cambios en la disponibilidad de nutrientes afectan a la vida marina.
+
+Ejemplos de Estudios:
+
+- Upwelling: En áreas de upwelling, el agua fría y rica en nutrientes asciende a la superficie, promoviendo la productividad biológica. Los trazadores de nutrientes pueden ayudar a identificar y estudiar estos eventos.
+- Zonas de Productividad Heterogénea : Algunas áreas del océano tienen niveles de productividad variables. Los trazadores de nutrientes pueden ayudar a entender las razones detrás de estas diferencias.
+
+- Para utilizar nutrientes como trazador -> una corrección de la cantidad de nutrientes añadidos debido a la oxidación del material fitoplantónico.
+- Concentración de un nutriente presente en el agua cuando estaba en la superficie: **valor preformado** (= concentración de nutrientes que poseía la masa de agua en superficie). Este valor preformado debe ser conservativo.
+
+**ÍNDICE "NO“ y “PO”**
+
+Calcular la parte de los nutrientes de origen oxidativo debido a la respiración, a partir de la AOU, y restarla a la concentración total de nutrientes -> [Nut]“preformed” : Concent. característica de la masa de agua original -> Trazador de la masa de agua, independiente de procesos biológicos.
+
+![alt text](<imagenes-4-curso/captu-oqa-5.22.png>)
+
+
+
+
+
+
 
 </div>
