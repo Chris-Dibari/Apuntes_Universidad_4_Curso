@@ -371,6 +371,23 @@ Cantidad de nitrato que se ha reciclado y que está presente en el medio marino 
 
 Forma de obtener los trazadores conservativos.
 
+**Índice $N^*$**: se trata de otro trazador derivado de los anteriores.
 
+Utilizado para saber cuanto se aleja la concentración de N que tengo en el medio respecto a la relación de Redfield. Indica aquellas zonas donde tenga un exceso de nitrato respecto a dicha relación y un defecto (posiblemente debido a la desnitrificación).
+
+Su distribución solo está afectada por transporte, nitrificación de MO rica en N y desnitrificación. Se propone para investigar la distribución de fijación de $N_2$ y desnitrificación en el océano:
+
+**$N^*$ bajo (<-3 mol·kg-1)**
+- Mar Arábigo, N y S Pacífico tropical oriental
+- Desnitrificación en la columna de agua, en zonas de mínimo oxígeno (OMZ)
+- Mar de Bering y cerca de márgenes continentales de E y W de América del N
+- Desnitrificación bentónica
+
+**$N^*$ alto (> 2 mol·kg-1)**
+- En la termoclina de Atlántico N tropical y subtropical, y en el Mar
+- Mediterráneo
+- Prevalece la fijación de nitrógeno.
+
+![alt text](<imagenes-4-curso/captu-oqa-5.26.png>)ç
 
 </div>
