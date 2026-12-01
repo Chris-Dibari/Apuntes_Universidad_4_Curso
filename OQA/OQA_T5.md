@@ -33,7 +33,7 @@ gases invernadero.
 - Isótopos estables: $18O$, $13C$
 - Isótopos radiactivos: serie uranio, torio y el radio.
 
-![alt text](<imagenes-4-curso/captu-oqa-5.1.png>)
+<img src="imagenes-4-curso/captu-oqa-5.1.png" style="display: block !important; margin-left: auto !important; margin-right: auto !important; width: 40% !important; height: auto !important;">
 
 **2. Trazadores de origen artificial:**
 
@@ -152,7 +152,7 @@ La edad se aplica a la introducción del contaminante en el agua, no al agua en 
 
 Todos son de carbono inorgánico:
 
-![alt text](<imagenes-4-curso/captu-oqa-5.6.png>)
+<img src="imagenes-4-curso/captu-oqa-5.6.png" style="display: block !important; margin-left: auto !important; margin-right: auto !important; width: 45% !important; height: auto !important;">
 
 En la naturaleza: 15 isótopos del C (núcleos contienen el mismo número de protones (6), pero un número diferente de neutrones (2-16) -> tienen propiedades químicas semejantes y masa atómica diferente (8-22)).
 Sólo 12C y 13C son estables y el 14C es el de mayor vida de los isótopos radiactivos (5730 ± 40 años frente a <20.3 minutos del resto).
@@ -226,7 +226,8 @@ Peng et al (1998) proponen un método de separación del 14C natural del antopog
 
 Existen muy pocas investigaciones centradas en las variaciones diarias de DELTA-14C. En un estudio realizado por McDuffee et al. (2007, Mar.Chem, 106: 510-515) en el Mar de los Sargasos:
 
-![alt text](<imagenes-4-curso/captu-oqa-14.png>)
+Variaciones diarias de DIC DELTA-14C (24 ‰) son varias veces superiores que las variaciones anuales en las aguas superficiales en la región media (3-4 ‰) durante las dos últimas décadas del siglo XX.
+Estas variaciones diarias se deben a la mezcla de aguas superficiales y subsuperficiales (más pobres en 14C).
 
 ### 4. Alcalinidad normalizada como trazador oceanográfico
 
@@ -365,9 +366,9 @@ Con respiración aerobia los organismos tienen más cantidad de energía por mol
 Al tener en cuenta la relación de Redfield, por cada 106 mol de carbono obtendo 16 de nitrato. AL sustituir y operar matematicamente se tiene que la variación de oxígeno por la MO da lugar a -9 delta de nitrato.
 Cantidad de nitrato que se ha reciclado y que está presente en el medio marino gracias a dicho proceso. La degradación de la MO produce (calculada a partir del consumo de oxígeno y teniendo en cuenta la relación de Redfield) se obtiene -9.
 
-![alt text](<imagenes-4-curso/captu-oqa-5.24.png>)
+<img src="imagenes-4-curso/captu-oqa-5.24.png" style="display: block !important; margin-left: auto !important; margin-right: auto !important; width: 50% !important; height: auto !important;">
 
-![alt text](<imagenes-4-curso/captu-oqa-5.25.png>)
+<img src="imagenes-4-curso/ccaptu-oqa-5.25.png" style="display: block !important; margin-left: auto !important; margin-right: auto !important; width: 50% !important; height: auto !important;">
 
 Forma de obtener los trazadores conservativos.
 
@@ -389,6 +390,6 @@ Su distribución solo está afectada por transporte, nitrificación de MO rica e
 - Mediterráneo
 - Prevalece la fijación de nitrógeno.
 
-![alt text](<imagenes-4-curso/captu-oqa-5.26.png>)ç
+![alt text](<imagenes-4-curso/captu-oqa-5.26.png>)
 
 </div>
