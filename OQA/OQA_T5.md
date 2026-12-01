@@ -148,7 +148,7 @@ La edad se aplica a la introducción del contaminante en el agua, no al agua en 
 
 ![alt text](<imagenes-4-curso/captu-oqa-5.5.png>)
 
-### 3, Isótopos del carbono como trazadores:
+### 3. Isótopos del carbono como trazadores:
 
 Todos son de carbono inorgánico:
 
@@ -183,10 +183,64 @@ Mayor diferencia isotópica = mayor productividad en la zona (puesto que se reti
 
 ![alt text](<imagenes-4-curso/captu-oqa-5.9.png>)
 
+**Composición isotópica del carbono inorgánico disuelto en zonas costeras:**
 
+Trazar el origen y el destino de las diferentes fuentes de carbono orgánico que se mezclan en estos entornos dinámicos.
 
+La tendencia general de δ13C-DIC en estuarios muestra un marcado gradiente longitudinal.
+- Zona fluvial: valores más negativos: (-5 ‰ y -25 ‰) -> agotamiento en 13C debido mayoritariamente a la degradación de carbono orgánico.
+- Zona marina: valores mayores (-2 y 2 ‰ ; con una media aproximada de 0) -> predominancia de DIC de origen marino y la influencia limitada de fuentes terrestres
 
+El incremento de δ13C-DIC en estuarios se debe:
+1. Emisión de $CO_2$ a la atmósfera: debido a una transferencia preferente de 12CO2 con respecto al $13CO_2$
+2. Producción primaria: como consecuencia de la discriminación isotópica de los organismos fotosintéticos con preferencia por el isotopo estable ligero (12C)
+3. Disolución de carbonatos con valores próximos a 0 ‰. Por otro lado, la degradación de carbono orgánico produce una disminución del valor de δ13C-DIC.
 
+**CARBONO CATORCE (14C)**
+
+Es producido en la atmósfera debido al bombardeo de átomos de nitrógeno por neutrones cósmicos.
+- Generación-degradación de 14C se encuentra prácticamente equilibrada
+- Es inestable -> se transmuta en 14N 
+- T1/2 = 5730 años y tau = 8200 años son del mismo orden de magnitud que el tiempo de mezcla de los océanos.
+
+El 14C es un trazador muy útil en oceanografía:
+- Estimar de manera cuantitativa el tiempo de residencia de masas de agua en diferentes profundidades
+- La mezcla de distintas masas de agua
+- La magnitud de las corrientes oceánicas.
+
+![alt text](<imagenes-4-curso/captu-oqa-5.10.png>)
+
+14C es uno de los trazadores más usados en oceanografía para estudios de circulación oceánica.
+
+El GEOSEC (Geochemical Ocean Sections Study): primer gran programa que se realizó para el análisis de radiocarbono en aguas oceánicas. Se midió la bomba de 14C y la profundidad de penetración en la columna de agua en el O. Atlántico (1972-1973), Pacifico (1973-1974) y O. Indico (1977-1978). Los datos obtenidos representan la distribución espacial global de 14C, que es requerida para la calibración de los modelos oceánicos, especialmente cuando estos modelos son utilizados para estimar la captación de CO2 del océano.
+
+![alt text](<imagenes-4-curso/captu-oqa-5.11.png>)
+
+![alt text](<imagenes-4-curso/captu-oqa-5.12.png>)
+
+![alt text](<imagenes-4-curso/captu-oqa-5.13.png>)
+
+El DELTA-14C medido en las aguas superficiales del océano se debe a 14C natural y antropogénico.
+
+Peng et al (1998) proponen un método de separación del 14C natural del antopogénico que se basa en la buena relación existente entre el radiocarbono de origen natural con el silicato disuelto presente en el agua de mar por debajo de los 1000 m de profundidad en el Pacífico (GEOSECS, WOCE).
+
+Existen muy pocas investigaciones centradas en las variaciones diarias de DELTA-14C. En un estudio realizado por McDuffee et al. (2007, Mar.Chem, 106: 510-515) en el Mar de los Sargasos:
+
+![alt text](<imagenes-4-curso/captu-oqa-14.png>)
+
+### 4. Alcalinidad normalizada como trazador oceanográfico
+
+![alt text](<imagenes-4-curso/captu-oqa-14.2.png>)
+
+- O. Atlántico: 2180-2450 umol kg-1
+- O. Pacífico: 2180-2400 umol kg-1
+- O. Indico: 2230-2360 umol kg-1
+
+Mínimo en las regiones ecuatoriales y un máximo alrededor de 30º N y 20º S del ecuador.
+
+AT superficial sigue el mismo comportamiento general de la salinidad en los océanos: AT es un componente mayoritario. La relación AT/S es prácticamente cte.
+
+Los valores del la AT de las aguas superficiales difieren de unos océanos a otros.
 
 En las aguas templadas tenemos más cantidad de organismos calcáreos y, además, siendo zonas más productivas se retiran nutrientes y sube la alcalinidad. El primer aspecto tiene mayor impacto que el segundo.
 
