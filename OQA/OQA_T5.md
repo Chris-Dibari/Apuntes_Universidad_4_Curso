@@ -362,9 +362,14 @@ Con respiración aerobia los organismos tienen más cantidad de energía por mol
 
 ![alt text](<imagenes-4-curso/captu-oqa-5.23.png>)
 
+Al tener en cuenta la relación de Redfield, por cada 106 mol de carbono obtendo 16 de nitrato. AL sustituir y operar matematicamente se tiene que la variación de oxígeno por la MO da lugar a -9 delta de nitrato.
+Cantidad de nitrato que se ha reciclado y que está presente en el medio marino gracias a dicho proceso. La degradación de la MO produce (calculada a partir del consumo de oxígeno y teniendo en cuenta la relación de Redfield) se obtiene -9.
+
 ![alt text](<imagenes-4-curso/captu-oqa-5.24.png>)
 
+![alt text](<imagenes-4-curso/captu-oqa-5.25.png>)
 
+Forma de obtener los trazadores conservativos.
 
 
 
