@@ -384,6 +384,7 @@ Su distribución solo está afectada por transporte, nitrificación de MO rica e
 - Desnitrificación bentónica
 
 **$N^*$ alto (> 2 mol·kg-1)**
+- Hay más nitrato del que debería haber según la relación de Redfield.
 - En la termoclina de Atlántico N tropical y subtropical, y en el Mar
 - Mediterráneo
 - Prevalece la fijación de nitrógeno.
